@@ -1,0 +1,81 @@
+
+* , *::after , *::before {
+box-sizing: border-box;
+padding: 0;
+margin: 0;
+}
+
+body{
+font-family: sans-serif;
+}
+
+#container{
+width: 90%;
+margin: auto;
+background-color: rgb(252, 247, 241);
+display: flex;
+align-items: center;
+flex-wrap: wrap;
+padding-top: 60px;
+}
+
+.electronics img{
+width: 400px;
+border-radius: 10px;
+}
+
+h1{
+font-size: 60px;
+font-family:sans-serif;
+font-weight: 900;
+}
+.numbar{
+width: 90%;
+margin: auto;
+}
+
+  /* =====================section3====================  */
+.services{
+width: 90%;
+margin: auto;
+background-color: rgb(255, 255, 255);
+}
+
+.itmes span{
+width: 30%;
+}
+.services h2{
+font-size: 48px;
+}
+.services p{
+font-size: 20px;
+}
+.card{
+transition: 0.3s;
+}
+.card:hover{
+transform: translateY(-10px);
+}
+  /* =====================section4====================  */
+.technology h3{
+font-size: 48px;
+}
+.nav2{
+color: rgb(146, 24, 24);
+}
+
+.card2{
+transition: 0.3s;
+}
+.card2:hover{
+transform: translateY(-10px);
+}
+  /* =====================section5====================  */
+.section5{
+  width: 90%;
+margin: auto;
+}
+
+.section5{
+  background-color: rgb(255, 251, 244);
+}
